@@ -9,5 +9,14 @@
         // Subtraction
         printf("%d\n", a-b);
 
+        // Multiplication
+        printf("%d\n", a*b);
+
+        // Division
+        printf("%d\n", b/a);
+
+        // Remainder
+        printf("%d\n", b%a);
+
         return 0;
     }
