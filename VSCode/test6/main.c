@@ -10,9 +10,17 @@ int main () {
     printf("%d\n", a--);   // nothing changed but it will change next time we use it.
 
     printf("%d\n", a);  // See now it changed.
-    
+
 
     // Decrement operator - (PRE decrement)
+
+    printf("%d\n", b);
+
+    printf("%d\n", --b);
+
+    printf("%d\n", --b);
+
+    printf("%d\n", --b);
 
     return 0;
 }
