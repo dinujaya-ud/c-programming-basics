@@ -6,7 +6,13 @@ int main () {
     int a = 6, b = 8;
 
     printf("%d\n", a);
-    printf("%d\n", a--);
+
+    printf("%d\n", a--);   // nothing changed but it will change next time we use it.
+
+    printf("%d\n", a);  // See now it changed.
+    
+
+    // Decrement operator - (PRE decrement)
 
     return 0;
 }
