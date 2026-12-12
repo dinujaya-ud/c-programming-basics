@@ -12,5 +12,8 @@ int main() {
 
     */
 
+
+    // true = 1 , false = 0
+
     return 0;
 }
