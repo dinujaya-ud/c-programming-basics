@@ -13,6 +13,9 @@ int main () {
         if (num1 > num2) {
             printf("First number is the largest");
         }
+        else {
+            printf("Second number is the largest");
+        }
         
     }
     else {
