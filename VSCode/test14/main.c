@@ -9,7 +9,9 @@ int main () {
     else if (number < 0) {
         printf("Negative");
     }
-    
+    else {
+        printf("Number is zero");
+    }    
 
     return 0;
 }
