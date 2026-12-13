@@ -1,6 +1,14 @@
 #include <stdio.h>
 int main () {
 
+    int number = -4;
+
+    if (number > 0) {
+        printf("Positive");
+    }
+    else if (number < 0) {
+        printf("Negative");
+    }
     
 
     return 0;
