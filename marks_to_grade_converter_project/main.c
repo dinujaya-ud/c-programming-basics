@@ -6,7 +6,15 @@ int main () {
     printf("Input your marks\n");
     scanf("%d", &marks);
 
-    printf("%d\n", marks);
+    if (marks <= 100) {
+        if (marks > 74) {
+            printf("Grade A");
+        }
+
+    }
+    else {
+        printf("Error");
+    }
 
     return 0;
 }
