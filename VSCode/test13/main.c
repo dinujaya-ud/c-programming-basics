@@ -9,5 +9,15 @@ int main () {
     printf("Enter second number\n");
     scanf("%d", num2);
 
+    if (num1 != num2) {
+        if (num1 > num2) {
+            printf("First number is the largest");
+        }
+        
+    }
+    else {
+        printf("Numbers are equal. try again");
+    }
+
     return 0;
 }
