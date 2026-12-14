@@ -25,5 +25,16 @@ int main () {
         printf("Error !");
     }
 
+    // using switch case statement
+
+    switch (choice) {
+        case 1:
+            printf("Red");
+        
+        case 2:
+            printf("");
+
+    }
+
     return 0;
 }
