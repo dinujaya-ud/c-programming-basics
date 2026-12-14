@@ -10,15 +10,15 @@ int main () {
     scanf("%d", &choice);
 
     if (choice == 1) {
-        printf("Red");
+        printf("Red\n");
     } 
 
     else if (choice == 2) {
-        printf("Blue");
+        printf("Blue\n");
     }
 
     else if (choice == 3) {
-        printf("Green");
+        printf("Green\n");
     }
 
     else {
@@ -32,7 +32,10 @@ int main () {
             printf("Red");
         
         case 2:
-            printf("");
+            printf("Blue");
+
+        case 3:
+            printf("Green");
 
     }
 
