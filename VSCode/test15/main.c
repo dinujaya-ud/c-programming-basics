@@ -6,7 +6,7 @@ int main () {
     int choice;
     printf("1. Red \n2. Blue \n3. Green\n");
 
-    printf("Select a colour");
+    printf("Select a colour\n");
     scanf("%d", &choice);
 
     if (choice == 1) {
