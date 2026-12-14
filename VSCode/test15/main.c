@@ -22,7 +22,7 @@ int main () {
     }
 
     else {
-        printf("Error !");
+        printf("Error !\n");
     }
 
     // using switch case statement
@@ -30,12 +30,19 @@ int main () {
     switch (choice) {
         case 1:
             printf("Red");
+        break;
         
         case 2:
             printf("Blue");
+        break;
 
         case 3:
             printf("Green");
+        break;
+
+        default:
+            printf("Error");
+        break;
 
     }
 
