@@ -20,7 +20,7 @@ int main () {
     while (j<=4) {
         
         printf("Hello Again\n");
-        i++;
+        j++;
 
     }
     
