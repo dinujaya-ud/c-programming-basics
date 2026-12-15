@@ -15,5 +15,16 @@ int main () {
         ++i;           // now i is getting higher by higher bcos of previous while statement. we need to use another variable
     }
 
+    int j=0;
+
+    while (j<=4) {
+        
+        printf("Hello Again\n");
+        i++;
+
+    }
+    
+
+
     return 0;
 }
