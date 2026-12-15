@@ -6,7 +6,7 @@ int main () {
 
     int i = 5;
 
-    while (i) {
+    while (i>0) {
         printf("Hello World\n");
         i--;
 
