@@ -12,5 +12,13 @@ int main () {
 
     }
 
+    // another way
+
+    int j = 5;
+
+    while (j) {
+        printf("Another way\n");
+    }
+
     return 0;
 }
