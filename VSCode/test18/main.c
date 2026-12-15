@@ -15,10 +15,16 @@ int main () {
     // another way
 
     int j = 5;
+    int x = 2;
 
     while (j) {
         printf("Another way\n");
     }
+
+    while (x) {
+        printf("Keep learning\n");
+    }
+
 
     return 0;
 }
