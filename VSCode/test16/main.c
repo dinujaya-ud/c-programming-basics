@@ -2,13 +2,15 @@
 #include <stdio.h>
 int main () {
 
-    int grade;
+    char grade;
     
     printf("Enter your grade\n");
-    scanf("%d", &grade);
+    scanf("%c", &grade);
 
-    switch () {
-        case A:
+    switch (grade) {
+        case 'A':
+            printf("Pass");
+        break;
     }
 
     return 0;
