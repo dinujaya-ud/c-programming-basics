@@ -12,7 +12,7 @@ int main () {
     while (i<=5) {
         printf("Hello Bro\n");
 
-        ++i;           // now i is getting higher by higher bcos of previous while statement. we need to use another variable
+        ++i;           // now i is getting higher and higher bcos of previous while statement. we need to use another variable
     }
 
     int j=0;
