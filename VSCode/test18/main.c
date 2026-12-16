@@ -19,10 +19,12 @@ int main () {
 
     while (j) {
         printf("Another way\n");
+        j--;
     }
 
     while (x) {
         printf("Keep learning\n");
+        x--;
     }
 
 
