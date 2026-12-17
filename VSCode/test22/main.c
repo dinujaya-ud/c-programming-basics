@@ -1,6 +1,10 @@
+// learn how to use break; statement
+
 #include <stdio.h>
 
 int main () {
+
+    //   1. For loops
 
     for (int i = 1; i<=5; i++) {
 
@@ -10,7 +14,31 @@ int main () {
             break;
         }
 
-    }    
+    }                                           printf("\n"); 
+
+
+    //   2. While loops
+
+    int a = 1;
+
+    while (a<=5) {
+
+        printf("%d\n", a);        
+
+        if ( a==3 ){
+            break;
+        }
+
+        a++;        // must at the last
+
+    }
+
+
+
+    //  3. do while loop
+
+
+    
 
     return 0;
 }
