@@ -17,12 +17,14 @@ int main () {
     int j = 5;
     int x = 2;
 
-    while (j) {
+    while (j) {  // similar to:   while( j != 0 )
+
         printf("Another way\n");
         j--;
+
     }
 
-    while (x) {
+    while (x) {  //similar to:   while( x != 0 )
         printf("Keep learning\n");
         x--;
     }
