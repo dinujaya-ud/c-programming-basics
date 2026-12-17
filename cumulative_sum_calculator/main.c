@@ -9,14 +9,22 @@ int main () {
 
     printf("Enter your number : \n");
     scanf("%d", &value);
+
+    if (value != 0) {
     
-    while (i<value) {
-        // printf("test\n");
-        sum = sum + i;
-        // printf("%d\n", sum);
-        i++;
+        while (i<value) {
+        
+            sum = sum + i;
+            
+            i++;
+        }    
+
+        printf("The total sum is : %d", sum);
+
     }
-    printf("The total sum is : %d", sum);
+    else {
+        printf("Bad input");
+    }
 
     return 0;
 }
