@@ -12,9 +12,9 @@ int main () {
 
     if (value != 0) {
     
-        while (i<value) {
+        while (i <= value) {
         
-            sum = sum + i;
+            sum = sum + i;  // sum += i;
             
             i++;
         }    
