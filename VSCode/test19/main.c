@@ -11,6 +11,7 @@ int main () {
 
         odd_numbers+=2;   // odd_numbers = odd_numbers + 2;
     }
+    printf("\n");
 
 
     // Print all even numbers below 20.
@@ -20,7 +21,7 @@ int main () {
     while (even_numbers < 20) {
 
         printf("%d\n", even_numbers);
-        
+
         even_numbers += 2;  // even_numbers = even_numbers + 2
 
     }
