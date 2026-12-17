@@ -3,10 +3,16 @@ int main () {
 
     printf("Welcome to cumulative sum calculator\n");
 
-    int value =0;
-    int i;
+    int value;
+    int i = 0;
 
-        
+    printf("Enter your number : \n");
+    scanf("%d", &value);
+    
+    while (i<value) {
+        printf("test\n");
+        i++;
+    }
 
 
     return 0;
