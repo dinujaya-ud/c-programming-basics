@@ -12,7 +12,7 @@ Hi! I’m learning **C programming** as a beginner. I’m starting with the basi
 - Operators and expressions
 - Decision making with `if` and `else`
 - Repetition with `for`, `while`, and `do-while` loops
-- Functions, arrays, pointers, and other fundamentals as I progress
+- `Functions`, `arrays`, `pointers`, `swap`, and other fundamentals as I progress
 
 ## 🗓️ Learning Day by Day
 
