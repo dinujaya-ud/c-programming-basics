@@ -37,6 +37,15 @@ int main () {
 
     //  3. do while loop
 
+    int j = 1;
+
+    do {
+        printf("%d\n", j);
+    }
+
+    while (j<=5);
+   
+    
 
     
 
