@@ -9,7 +9,21 @@ int main () {
 
     printf("%d\n", marks[4]);
 
-    printf("%d\n", numbers[0]);
+    printf("%d\n", numbers[0]);             printf("\n");
+
+
+
+    int arr[] = {1,2,3,4,5,6,7};
+
+    int i = 0;
+
+    while (i <= 6 ) {
+        printf("%d\n", arr[i]);
+        i++;
+    }
+
+
 
     return 0;
+
 }
