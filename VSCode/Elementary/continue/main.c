@@ -39,8 +39,20 @@ int main () {
 
     //      3. Do-While loop
 
-    
+    int c = 1;
 
+    do {
+
+        if (c==3) {
+            c++;
+            continue;
+        }
+
+        printf("%d\n", c);
+        c++;
+    }
+
+    while ( c<=5 );
 
     return 0;
 }
