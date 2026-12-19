@@ -11,7 +11,9 @@ int main () {
 
     // infinite while loop
 
-    
+    while (1) {
+        printf("infinite while loop");
+    }
 
     return 0;
 }
