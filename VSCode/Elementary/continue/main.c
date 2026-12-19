@@ -13,7 +13,7 @@ int main () {
 
         printf("%d\n", a);
 
-    }                                   printf("\n");
+    }                                     printf("\n");
 
 
 
@@ -23,13 +23,24 @@ int main () {
 
     while (b<=5) {
 
+        // b++;
+
         if (b==3) {
+            b++;  // first of all need to increase the value of b
             continue;
         }
 
         printf("%d\n", b);
+        b++;
 
-    }
+    }                                      printf("\n");
+
+
+
+    //      3. Do-While loop
+
+    
+
 
     return 0;
 }
