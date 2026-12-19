@@ -13,6 +13,22 @@ int main () {
 
         printf("%d\n", a);
 
+    }                                   printf("\n");
+
+
+
+    //      2. While loop
+
+    int b = 1;
+
+    while (b<=5) {
+
+        if (b==3) {
+            continue;
+        }
+
+        printf("%d\n", b);
+
     }
 
     return 0;
