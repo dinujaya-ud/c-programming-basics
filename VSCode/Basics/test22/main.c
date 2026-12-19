@@ -15,5 +15,13 @@ int main () {
         printf("infinite while loop");
     }
 
+    // infinite do-while loop
+
+    do {
+        printf("infinite do-while loop");
+    }
+    while (1);
+
+
     return 0;
 }
