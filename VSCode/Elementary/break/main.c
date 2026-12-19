@@ -31,7 +31,7 @@ int main () {
 
         a++;        // must at the last
 
-    }
+    }                                                    printf("\n"); 
 
 
 
@@ -40,14 +40,18 @@ int main () {
     int j = 1;
 
     do {
-        printf("%d\n", j);
+        printf("%d\n", j); 
+
+        if (j==3) {
+            break;
+        }
+
+        j++;
+
     }
 
-    while (j<=5);
-   
-    
-
-    
+    while ( j<=5 );
+        
 
     return 0;
 }
