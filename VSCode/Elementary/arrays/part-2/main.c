@@ -9,8 +9,15 @@ int main () {
     printf("%d\n", arr[1]);
     printf("============");
 
+    // add new values into array
+
     arr[0] = 7;
     arr[1] = 2;
+    arr[2] = 8;
+
+    // print new array items
+
+    
 
     return 0;
 }
