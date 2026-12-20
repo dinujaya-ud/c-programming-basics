@@ -17,7 +17,8 @@ int main () {
 
     // print new array items
 
-    
+    printf("\n%d", arr[0]);
+    printf("\n%d", arr[1]);
 
     return 0;
 }
