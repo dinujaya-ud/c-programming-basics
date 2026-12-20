@@ -8,7 +8,9 @@ int main () {
 
     for(; i<5; i++) {
 
-
+        arr[i] = i + 7;
+        printf("%d", arr[i]);
+        
     }
 
     return 0;
