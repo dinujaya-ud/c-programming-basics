@@ -7,6 +7,10 @@ int main () {
 
     printf("%d\n", arr[0]);
     printf("%d\n", arr[1]);
+    printf("============");
+
+    arr[0] = 7;
+    arr[1] = 2;
 
     return 0;
 }
