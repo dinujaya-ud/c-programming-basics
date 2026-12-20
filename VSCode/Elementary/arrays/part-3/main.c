@@ -4,8 +4,9 @@
 int main () {
 
     int arr[5];
-    
-    for(int i; i<=5; i++) {
+    int i = 0;
+
+    for(; i<5; i++) {
 
 
     }
