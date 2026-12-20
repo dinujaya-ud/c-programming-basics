@@ -7,7 +7,7 @@ int main () {
 
     printf("%d\n", arr[0]);
     printf("%d\n", arr[1]);
-    printf("============");
+    printf("============\n");
 
     // add new values into array
 
