@@ -23,6 +23,22 @@ int main () {
     printf("%d\n", &arr[4]);
 
 
+    // char  
+                            printf("\n");
+    
+    char letters[] = {'a','b','c','d','e'};
+
+    printf("%d\n", &letters);
+
+    printf("%d\n", &letters[0]);
+    printf("%d\n", &letters[1]);
+    printf("%d\n", &letters[2]);
+    printf("%d\n", &letters[3]);
+    printf("%d\n", &letters[4]);
+
+
+
+
     return 0;
 }
  
