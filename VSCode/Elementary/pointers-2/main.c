@@ -28,7 +28,7 @@ int main () {
     // char  (increase by 1 bit)
 
                             printf("\n");
-                            
+
     
     char letters[] = {'a','b','c','d','e'};
 
@@ -39,8 +39,6 @@ int main () {
     printf("%d\n", &letters[2]);
     printf("%d\n", &letters[3]);
     printf("%d\n", &letters[4]);
-
-
 
 
     return 0;
