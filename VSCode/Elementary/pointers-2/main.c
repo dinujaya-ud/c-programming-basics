@@ -5,7 +5,7 @@ int main () {
     float b = 3.14;
     char c = 'c';
 
-    printf("\nMemory address is %x\n", &a);     //   %x  =  output is in hexadecimal 
+    printf("Memory address is %d\n", &a);     //   %x  =  output is in integers
     printf("Memory address is %x\n", &b);       //   %x  =  output is in hexadecimal 
     printf("Memory address is %x\n", &c);       //   %x  =  output is in hexadecimal 
 
