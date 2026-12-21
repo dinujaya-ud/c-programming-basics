@@ -10,5 +10,11 @@ int main () {
 
     printf("%d\n", *x_memory_address);
 
+    printf("%d\n", x_memory_address);
+
+    printf("%d\n", &x);
+
+    printf("%d\n", &x_memory_address);
+
     return 0;
 }
