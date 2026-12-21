@@ -12,6 +12,8 @@ int main () {
 
     // pointer of an array
 
+    // int (increase by 4 bits)
+
     int arr[] = {1,2,3,4,5};
 
     printf("%d\n", &arr);
@@ -23,8 +25,10 @@ int main () {
     printf("%d\n", &arr[4]);
 
 
-    // char  
+    // char  (increase by 1 bit)
+
                             printf("\n");
+                            
     
     char letters[] = {'a','b','c','d','e'};
 
