@@ -10,10 +10,20 @@ int main () {
     printf("Memory address is %p\n", &c);       //   %p  =  output is in pointer address 
 
 
+    // pointer of an array
+
+    int arr[] = {1,2,3,4,5};
+
+    printf("%d\n", &arr);
+
+    printf("%d\n", &arr[0]);
+    printf("%d\n", &arr[1]);
+    printf("%d\n", &arr[2]);
+    printf("%d\n", &arr[3]);
+    printf("%d\n", &arr[4]);
 
 
     return 0;
 }
  
 
-//   %x  =  output is in hexadecimal 
