@@ -6,6 +6,8 @@ int main () {
     char z;
 
     printf("Memory address is %d\n", &x);
+    printf("Memory address is %d\n", &y);
+    printf("Memory address is %d\n", &z);
 
 
     return 0;
