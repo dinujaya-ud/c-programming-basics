@@ -51,7 +51,8 @@ int main () {
 
     else {
        
-        printf("No discount");
+        printf("%s\n", name);
+        printf("-No discount-");
     }
 
     return 0;
