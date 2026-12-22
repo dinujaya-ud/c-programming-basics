@@ -3,6 +3,7 @@ int main () {
 
     float total_bill;
     float discount=0;
+    float total_discount;
     char name[10];
 
     printf("Enter customer name: ");
@@ -15,9 +16,12 @@ int main () {
     printf("%s\n", name);
 
     if (total_bill > 20000) {
+
         discount = (25.0/100);  // always use a float value. if u use int for both, not working.
 
-        total_bill = total_bill * discount;
+        total_discount = total_bill * discount;
+        total_bill = total_bill - total_discount;
+
 
         printf("%.2f", total_bill);
     }
