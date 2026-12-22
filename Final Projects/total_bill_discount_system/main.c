@@ -14,5 +14,17 @@ int main () {
     printf("%.2f\n", total_bill);
     printf("%s\n", name);
 
+    if (total_bill > 20000) {
+        printf("Discount 25/100");
+    }
+
+    else if (total_bill > 10000) {
+        printf("Discount 10/100");
+    }
+
+    else if () {
+        
+    }
+
     return 0;
 }
