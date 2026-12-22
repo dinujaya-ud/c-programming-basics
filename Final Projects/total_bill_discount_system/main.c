@@ -2,7 +2,7 @@
 int main () {
 
     float total_bill;
-    float discount;
+    float discount=0;
     char name[10];
 
     printf("Enter customer name: ");
@@ -15,7 +15,11 @@ int main () {
     printf("%s\n", name);
 
     if (total_bill > 20000) {
-        printf("Discount 25/100");
+        discount = 25/100;
+
+        total_bill = total_bill * discount;
+
+        printf("%.2f", total_bill);
     }
 
     else if (total_bill > 10000) {
@@ -29,7 +33,7 @@ int main () {
     }
 
     else {
-        
+       
         printf("No discount");
     }
 
