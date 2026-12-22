@@ -9,10 +9,10 @@ int main () {
 
     while (i<=5) {
 
-        printf("Enter customer name: ");
+        printf("\nEnter customer name: ");
         scanf("%s", &name);
 
-        printf("\nEnter total bill amount: ");
+        printf("Enter total bill amount: ");
         scanf("%f", &total_bill);  
         
 
@@ -53,7 +53,7 @@ int main () {
         else {
         
             printf("%s\n", name);
-            printf("-No discount-");
+            printf("-No discount-\n");
         }
 
         i++;
