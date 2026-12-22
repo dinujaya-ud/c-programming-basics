@@ -5,54 +5,59 @@ int main () {
     float discount=0;
     float total_discount;
     char name[10];
+    int i = 1;
 
-    printf("Enter customer name: ");
-    scanf("%s", &name);
+    while (i<=5) {
 
-    printf("\nEnter total bill amount: ");
-    scanf("%f", &total_bill);
+        printf("Enter customer name: ");
+        scanf("%s", &name);
 
-    // printf("%.2f\n", total_bill);
-    
+        printf("\nEnter total bill amount: ");
+        scanf("%f", &total_bill);  
+        
 
-    if (total_bill > 20000) {
+        if (total_bill > 20000) {
 
-        discount = (25.0/100);  // always use a float value. if u use int for both, not working.
+            discount = (25.0/100);  // always use a float value. if u use int for both, not working.
 
-        total_discount = total_bill * discount;
-        total_bill = total_bill - total_discount;
+            total_discount = total_bill * discount;
+            total_bill = total_bill - total_discount;
 
-        printf("%s\n", name);
-        printf("%.2f", total_bill);
-    }
+            printf("%s\n", name);
+            printf("%.2f", total_bill);
+        }
 
-    else if (total_bill > 10000) {
+        else if (total_bill > 10000) {
 
-        discount = 15.0/100;
+            discount = 15.0/100;
 
-        total_discount = total_bill * discount;
-        total_bill = total_bill - total_discount;
+            total_discount = total_bill * discount;
+            total_bill = total_bill - total_discount;
 
-        printf("%s\n", name);
-        printf("%.2f", total_bill);
-    }
+            printf("%s\n", name);
+            printf("%.2f", total_bill);
+        }
 
-    else if (total_bill > 5000 && total_bill <= 10000) {
+        else if (total_bill > 5000 && total_bill <= 10000) {
 
-        discount = 10.0/100;
+            discount = 10.0/100;
 
-        total_discount = total_bill * discount;
-        total_bill = total_bill - total_discount;
+            total_discount = total_bill * discount;
+            total_bill = total_bill - total_discount;
 
-        printf("%s\n", name);
-        printf("%.2f", total_bill);
+            printf("%s\n", name);
+            printf("%.2f", total_bill);
 
-    }
+        }
 
-    else {
-       
-        printf("%s\n", name);
-        printf("-No discount-");
+        else {
+        
+            printf("%s\n", name);
+            printf("-No discount-");
+        }
+
+        i++;
+
     }
 
     return 0;
