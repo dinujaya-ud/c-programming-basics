@@ -39,7 +39,13 @@ int main () {
 
     else if (total_bill > 5000 && total_bill < 10000) {
 
-        printf("Discount 10/100");
+        discount = 10.0/100;
+
+        total_discount = total_bill * discount;
+        total_bill = total_bill - total_discount;
+
+        printf("%s\n", name);
+        printf("%.2f", total_bill);
 
     }
 
