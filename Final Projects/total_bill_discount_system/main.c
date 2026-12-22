@@ -7,7 +7,7 @@ int main () {
     char name[10];
     int i = 1;
 
-    while (i<=5) {
+    while (i<=100) {
 
         printf("\nEnter customer name: ");
         scanf("%s", &name);
