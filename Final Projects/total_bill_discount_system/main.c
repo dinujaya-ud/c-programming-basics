@@ -15,7 +15,7 @@ int main () {
     printf("%s\n", name);
 
     if (total_bill > 20000) {
-        discount = 25/100;
+        discount = (25.0/100);  // always use a float value. if u use int for both, not working.
 
         total_bill = total_bill * discount;
 
