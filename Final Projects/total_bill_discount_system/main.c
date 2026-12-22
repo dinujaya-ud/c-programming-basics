@@ -8,10 +8,10 @@ int main () {
     printf("Enter customer name: ");
     scanf("%s", name);
 
-    printf("Enter total bill amount");
+    printf("\nEnter total bill amount: ");
     scanf("%d", total_bill);
 
-    printf("%d\n", total_bill);
+    printf("%f\n", total_bill);
     printf("%s\n", name);
 
     return 0;
