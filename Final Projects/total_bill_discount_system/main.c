@@ -19,11 +19,17 @@ int main () {
     }
 
     else if (total_bill > 10000) {
-        printf("Discount 10/100");
+        printf("Discount 15/100");
     }
 
-    else if () {
-        
+    else if (total_bill > 5000 && total_bill < 10000) {
+
+        printf("Discount 10/100");
+
+    }
+
+    else {
+        printf("No discount");
     }
 
     return 0;
