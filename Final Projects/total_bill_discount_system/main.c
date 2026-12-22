@@ -12,7 +12,7 @@ int main () {
     printf("\nEnter total bill amount: ");
     scanf("%f", &total_bill);
 
-    printf("%.2f\n", total_bill);
+    // printf("%.2f\n", total_bill);
     
 
     if (total_bill > 20000) {
@@ -37,7 +37,7 @@ int main () {
         printf("%.2f", total_bill);
     }
 
-    else if (total_bill > 5000 && total_bill < 10000) {
+    else if (total_bill > 5000 && total_bill <= 10000) {
 
         discount = 10.0/100;
 
