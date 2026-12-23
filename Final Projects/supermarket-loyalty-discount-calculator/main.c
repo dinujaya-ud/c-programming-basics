@@ -6,33 +6,55 @@ Write C code to read the required inputs, calculate the discount amount, and dis
 #include <stdio.h>
 int main () {
 
-    float discount;
-    float bill;
-    
-    printf("Enter total bill amount: ");
-    scanf("%f", &bill);
+    float discount_percentage;
+    float final_discount;
+    float final_bill;
+    char name[10] = "";
+    int i;
 
-    if (bill > 6000) {
+    for (i=1; i<=3; i++) {
 
-        printf("12/100");
+        printf("\nEnter your name: ");
+        scanf("%s", &name);
+        
+        printf("Enter total bill amount: ");
+        scanf("%f", &final_bill);
 
-    }
+        if (final_bill > 6000) {
 
-    else if (bill >= 3000 && bill < 6000) {
+            discount_percentage = 12.0/100;
 
-        printf("7/100");
+            final_discount = final_bill * discount_percentage;
 
-    }
+            final_bill = final_bill - final_discount;
 
-    else if (bill > 0 && bill < 3000) {
+        }
 
-        printf("3/100");
+        else if (final_bill >= 3000 && final_bill < 6000) {
 
-    }
+            discount_percentage = 7.0/100;
 
-    else {
-        printf("test");
-    }
+            final_discount = final_bill * discount_percentage;
+
+            final_bill = final_bill - final_discount;
+
+        }
+
+        else if (final_bill > 0 && final_bill < 3000) {
+
+            discount_percentage = 3.0/100;
+
+            final_discount = final_bill * discount_percentage;
+
+            final_bill = final_bill - final_discount;        
+
+        }
+
+        printf("Customer name: %s\n", name);
+        printf("final amount to be paid: %.2f", final_bill);
+        printf("\n");
+
+    }    
 
     return 0;
 }
