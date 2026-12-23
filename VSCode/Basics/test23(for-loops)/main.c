@@ -10,5 +10,17 @@ int main () {
         printf("%d\n", i);
     }
 
+// print following sequence:  10,15,20,25,30,35
+
+    int count;
+
+    for (count=1; count<=35; count++) {
+
+        
+
+    }
+
+
+
     return 0;
 }
