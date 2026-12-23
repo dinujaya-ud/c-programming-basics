@@ -10,16 +10,18 @@ int main () {
         printf("%d\n", i);
     }
 
+
+printf("================");
 // print following sequence:  10,15,20,25,30,35
+
 
     int count;
 
-    for (count=1; count<=35; count++) {
+    for (count=1; count<=35; count+=5) {
 
-        
+        printf("%d\n", count);
 
     }
-
 
 
     return 0;
