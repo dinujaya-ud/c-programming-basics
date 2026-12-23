@@ -23,8 +23,8 @@ int main () {
             total_discount = total_bill * discount;
             total_bill = total_bill - total_discount;
 
-            printf("%s\n", name);
-            printf("%.2f\n", total_bill);
+            printf("Customer name is = %s\n", name);
+            printf("Your bill after discount: %.2f\n", total_bill);
         }
 
         else if (total_bill > 10000) {
@@ -34,8 +34,8 @@ int main () {
             total_discount = total_bill * discount;
             total_bill = total_bill - total_discount;
 
-            printf("%s\n", name);
-            printf("%.2f\n", total_bill);
+            printf("Customer name is = %s\n", name);
+            printf("Your bill after discount: %.2f\n", total_bill);
         }
 
         else if (total_bill > 5000 && total_bill <= 10000) {
@@ -45,14 +45,14 @@ int main () {
             total_discount = total_bill * discount;
             total_bill = total_bill - total_discount;
 
-            printf("%s\n", name);
-            printf("%.2f\n", total_bill);
+            printf("Customer name is =  %s\n", name);
+            printf("Your bill after discount: %.2f\n", total_bill);
 
         }
 
         else {
         
-            printf("%s\n", name);
+            printf("Customer name is =  %s\n", name);
             printf("-No discount-\n");
         }
 
