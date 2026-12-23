@@ -10,9 +10,17 @@ int main () {
     float bill;
     
     printf("Enter total bill amount: ");
-    scanf("%f", bill);
+    scanf("%f", &bill);
 
-    
+    if (bill > 0 && bill < 3000) {
+
+        printf("3/100");
+
+    }
+
+    else {
+        printf("test");
+    }
 
     return 0;
 }
