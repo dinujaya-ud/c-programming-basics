@@ -11,13 +11,13 @@ int main () {
     }
 
 
-printf("================");
+printf("================\n");
 // print following sequence:  10,15,20,25,30,35
 
 
     int count;
 
-    for (count=1; count<=35; count+=5) {
+    for (count=10; count<=35; count+=5) {   // count must start from 10 to print 10.
 
         printf("%d\n", count);
 
