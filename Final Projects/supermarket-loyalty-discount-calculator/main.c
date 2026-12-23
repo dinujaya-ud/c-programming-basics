@@ -12,7 +12,19 @@ int main () {
     printf("Enter total bill amount: ");
     scanf("%f", &bill);
 
-    if (bill > 0 && bill < 3000) {
+    if (bill > 6000) {
+
+        printf("12/100");
+
+    }
+
+    else if (bill >= 3000 && bill < 6000) {
+
+        printf("7/100");
+
+    }
+
+    else if (bill > 0 && bill < 3000) {
 
         printf("3/100");
 
