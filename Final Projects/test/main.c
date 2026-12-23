@@ -1,0 +1,12 @@
+/* A large supermarket keeps a simple computerized system to calculate discounts for its customers at the billing counter.
+Each customer provides their name and the total value of items purchased. 
+Based on the total bill amount, the supermarket offers a loyalty discount to encourage repeat customers. 
+Write C code to read the required inputs, calculate the discount amount, and display the final amount to be paid by the customer for 50 customers. */
+
+#include <stdio.h>
+int main () {
+
+    
+
+    return 0;
+}

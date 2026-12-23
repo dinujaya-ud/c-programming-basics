@@ -12,6 +12,7 @@ int main () {
 
 
 printf("================\n");
+
 // print following sequence:  10,15,20,25,30,35
 
 
@@ -22,7 +23,6 @@ printf("================\n");
         printf("%d\n", count);
 
     }
-
 
     return 0;
 }
