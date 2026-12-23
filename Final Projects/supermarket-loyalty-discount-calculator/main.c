@@ -6,6 +6,12 @@ Write C code to read the required inputs, calculate the discount amount, and dis
 #include <stdio.h>
 int main () {
 
+    float discount;
+    float bill;
+    
+    printf("Enter total bill amount: ");
+    scanf("%f", bill);
+
     
 
     return 0;
