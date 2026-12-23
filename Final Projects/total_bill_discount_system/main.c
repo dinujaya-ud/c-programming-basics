@@ -55,7 +55,7 @@ int main () {
             printf("Customer name is =  %s\n", name);
             printf("-No discount-\n");
         }
-
+        
         i++;
 
     }
