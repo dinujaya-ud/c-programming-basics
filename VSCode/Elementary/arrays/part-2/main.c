@@ -21,6 +21,7 @@ int main () {
 
     printf("\n%d", arr[0]);
     printf("\n%d", arr[1]);
+    printf("\n%d", arr[3]);
 
     return 0;
 }
