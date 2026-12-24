@@ -16,7 +16,6 @@ int main () {
     arr[2] = 8;
     arr[3] = 735;
 
-
     // print new array items
 
     printf("\n%d", arr[0]);
