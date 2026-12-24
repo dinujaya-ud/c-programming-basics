@@ -9,10 +9,10 @@ int main () {
     float discount_percentage;
     float final_discount;
     float final_bill;
-    char name[10] = "";
+    char name[50] = "";
     int i;
 
-    for (i=1; i<=3; i++) {
+    for (i=1; i<=100; i++) {
 
         printf("\nEnter your name: ");
         scanf("%s", &name);
@@ -51,6 +51,7 @@ int main () {
         }
 
         printf("Customer name: %s\n", name);
+        printf("Discount amount: %.2f\n", final_discount);
         printf("final amount to be paid: %.2f", final_bill);
         printf("\n");
 
