@@ -14,6 +14,8 @@ int main () {
     arr[0] = 7;
     arr[1] = 2;
     arr[2] = 8;
+    arr[3] = 735;
+
 
     // print new array items
 
