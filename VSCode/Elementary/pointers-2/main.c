@@ -41,7 +41,6 @@ int main () {
     printf("%d\n", &letters[4]);
 
 
-    return 0;
 }
  
 
