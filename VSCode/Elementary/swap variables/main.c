@@ -13,7 +13,8 @@ int main () {
         a = b;
         b = temp;
 
-
+        printf("After: a = %d\n", a);
+        printf("After: b = %d\n", b);
     
 
     return 0;
