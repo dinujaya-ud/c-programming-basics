@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main () {
 
-    int main () {
+    
         int a = 5;
         int b = 12;
         int temp;
@@ -14,7 +14,7 @@ int main () {
         b = temp;
 
 
-    }
+    
 
     return 0;
 }
