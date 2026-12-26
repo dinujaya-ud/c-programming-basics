@@ -33,6 +33,7 @@ int main () {
     char letters[] = {'a','b','c','d','e'};
 
     printf("%d\n", &letters);
+    
 
     printf("%d\n", &letters[0]);
     printf("%d\n", &letters[1]);
