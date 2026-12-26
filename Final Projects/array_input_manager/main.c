@@ -3,7 +3,7 @@ int main () {
 
     int j = 1;
     int i = 0;
-    char suffix = "";
+    char *suffix;
 
     int counts[10] = {0};
 
