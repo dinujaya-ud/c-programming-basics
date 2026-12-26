@@ -3,10 +3,10 @@ int main () {
 
     int j = 1;
     int i = 0;
+
     char *suffix;
 
     int counts[10] = {0};
-
 
     while (j<=10) {   
 
@@ -22,9 +22,13 @@ int main () {
 
             suffix = "rd";
 
+        } else {
+
+            suffix = "";
+
         }
 
-        printf("Enter %d %s number", j,suffix);
+        printf("Enter %d %s number: ", j,suffix);
         scanf("\n%d", &counts[i]);
         
         j++;
