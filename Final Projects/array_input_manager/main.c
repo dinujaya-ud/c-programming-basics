@@ -24,7 +24,7 @@ int main () {
 
         } else {
 
-            suffix = "";
+            suffix = "th";
 
         }
 
