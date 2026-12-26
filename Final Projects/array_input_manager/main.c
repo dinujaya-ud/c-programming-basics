@@ -8,7 +8,7 @@ int main () {
 
     while (j<=10) {   
 
-        printf("Enter number ", j);
+        printf("Enter number %d\n", j);
         j++;
 
     }
