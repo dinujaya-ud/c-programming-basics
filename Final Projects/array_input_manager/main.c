@@ -16,11 +16,11 @@ int main () {
 
         } else if (j==2) {
 
-            suffix == "nd";
+            suffix = "nd";
 
         } else if (j==3) {
 
-            suffix == "rd";
+            suffix = "rd";
 
         }
 
