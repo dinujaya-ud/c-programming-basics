@@ -13,6 +13,12 @@ int main () {
         scanf("\n%d", &counts[i]);
         
         j++;
+        i++;
+
+    }
+
+    for (int x = 0; x<=9; x++) {
+        printf("%d\t", )
 
     }
 
