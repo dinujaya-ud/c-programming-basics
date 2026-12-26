@@ -18,7 +18,7 @@ int main () {
     }
 
     for (int x = 0; x<=9; x++) {
-        printf("%d\t", counts[x]);
+        printf("\n%d\t", counts[x]);
 
     }
 
