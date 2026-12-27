@@ -1,5 +1,9 @@
 #include <stdio.h>
 
+void myfunction() {
+    
+}
+
 int main() {
 
 
