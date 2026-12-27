@@ -10,5 +10,9 @@ int main() {
 
     myfunction();
 
+    myfunction();
+    
+    myfunction();
+
     return 0;
 }
