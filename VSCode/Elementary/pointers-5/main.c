@@ -8,7 +8,7 @@ int  main () {
     printf("%d\n", num1);
 
     // print the value of ptr
-    printf("%d\n", ptr);
+    printf("%p\n", ptr);
 
     // print the value pointed by the pointer
     printf("%d\n", *ptr);
