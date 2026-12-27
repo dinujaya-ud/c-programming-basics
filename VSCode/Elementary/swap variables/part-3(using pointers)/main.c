@@ -15,5 +15,13 @@ int main() {
     printf("Ptr1 is: %d\n", *ptr1);
     printf("Ptr2 is: %d\n", *ptr2);
 
+    temp = *ptr1;
+    *ptr1 = *ptr2;
+    *ptr2 = temp;
+
+    printf("After:\n");
+    printf("Ptr1 is: %d\n", *ptr1);
+    printf("Ptr2 is: %d\n", *ptr2);
+
     return 0;
 }
