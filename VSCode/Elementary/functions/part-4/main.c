@@ -8,7 +8,7 @@ int addition(int x) {
 
 int main() {
 
-    addition(7);
+    printf("%d", addition(5));
 
     return 0;
 }
