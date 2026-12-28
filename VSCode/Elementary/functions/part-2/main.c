@@ -10,6 +10,7 @@ void myfunction(char name[]) {
 
 int main() {
 
+    myfunction("Kasun");
     
     return 0;
 }
