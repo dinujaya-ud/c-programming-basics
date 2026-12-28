@@ -10,5 +10,7 @@ int main () {
 
     myfunction("Dinujaya", 18);
 
+    myfunction("Dakki", 20);
+
     return 0;
 }
