@@ -1,6 +1,8 @@
+// How to create functions with parameters.
+
 #include <stdio.h>
 
-void myfunction() {
+void myfunction(char name[]) {
 
     
 
