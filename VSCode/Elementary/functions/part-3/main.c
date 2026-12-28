@@ -2,12 +2,13 @@
 
 void myfunction(char name[], int age) {
 
-    printf("My name is %s and my age is %d years old", name,age);
+    printf("My name is %s and my age is %d years old\n", name,age);
 
 }
 
 int main () {
 
+    myfunction("Dinujaya", 18);
 
     return 0;
 }
