@@ -4,7 +4,7 @@
 
 void myfunction(char name[]) {
 
-    
+    printf("Good morning %s\n", name);
 
 }
 
