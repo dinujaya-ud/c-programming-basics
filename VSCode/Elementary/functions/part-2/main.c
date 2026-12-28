@@ -11,6 +11,8 @@ void myfunction(char name[]) {
 int main() {
 
     myfunction("Kasun");
+    myfunction("Sujith");
+    myfunction("Ashan");
     
     return 0;
 }
