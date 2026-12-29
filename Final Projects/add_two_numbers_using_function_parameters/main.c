@@ -8,10 +8,10 @@ int main() {
     float value;
 
     printf("Enter first number: ");
-    scanf("%f", num1);
+    scanf("%f", &num1);
 
     printf("Enter second number: ");
-    scanf("%f", num2);
+    scanf("%f", &num2);
 
     value = calculator(num1,num2);
 
@@ -22,6 +22,6 @@ int main() {
 
 int calculator(float x1, float x2) {
 
-
+    return x1 + x2;
 
 }
