@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int calculator();
+int calculator(float x1, float x2);
 
 int main() {
 
@@ -20,7 +20,7 @@ int main() {
     return 0;
 }
 
-int calculator() {
+int calculator(float x1, float x2) {
 
 
 
