@@ -1,7 +1,10 @@
 #include <stdio.h>
 
 // prototype
+
 int square(int y);
+
+// main 
 
 int main() {
 
