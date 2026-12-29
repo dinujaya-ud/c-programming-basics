@@ -1,13 +1,13 @@
 #include <stdio.h>
 
 // prototype
-void square(int y);
+int square(int y);
 
 int main() {
 
-    int x = square();
+    int x = square(3);
 
-
+    printf("%d", x);
 
     return 0;
 }
