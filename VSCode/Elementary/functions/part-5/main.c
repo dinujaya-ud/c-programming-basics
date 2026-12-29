@@ -12,7 +12,7 @@ int main() {
     return 0;
 }
 
-//Implementation
+// Implementation
 
 int square(int y) {
 
