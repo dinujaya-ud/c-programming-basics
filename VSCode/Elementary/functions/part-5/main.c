@@ -1,9 +1,12 @@
 #include <stdio.h>
 
 // prototype
-void square();
+void square(int y);
 
 int main() {
+
+    int x = square();
+
 
 
     return 0;
@@ -13,5 +16,5 @@ int main() {
 
 int square(int y) {
 
-
+    return y*y;
 }
