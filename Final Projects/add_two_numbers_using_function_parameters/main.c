@@ -15,7 +15,7 @@ int main() {
 
     value = calculator(num1,num2);
 
-    printf("%f", value);
+    printf("%.3f", value);
 
     return 0;
 }
