@@ -5,12 +5,17 @@ int calculator();
 int main() {
 
     float num1,num2;
+    float value;
 
     printf("Enter first number: ");
     scanf("%f", num1);
 
     printf("Enter second number: ");
     scanf("%f", num2);
+
+    value = calculator(num1,num2);
+
+    printf("%f", value);
 
     return 0;
 }
