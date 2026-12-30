@@ -23,8 +23,10 @@
    This project gives you practice with 
    arrays, functions, parameters and return values, loops, conditions, switch, break, continue, pointers, and swapping. */
 
-void get_marks();
 void show_menu();
+void get_marks();
+char get_grade(int m);
+void print_results();
 
 int students_count,marks;
 // int a=0;
@@ -66,40 +68,6 @@ void get_marks() {
       }
 }
 
-/* char get_grade() {
-
-   char grade;
-
-   for (int i=0; i<students_count; i++) {
-
-      if (arr[i] >= 75) {
-
-         grade = 'A';
-
-      } else if (arr[i] >= 65) {
-
-         grade = 'B';
-
-      } else if (arr[i] >= 55) {
-
-         grade = 'C';
-
-      } else if (arr[i] >= 35) {
-
-         grade = 'S';
-
-      } else {
-
-         grade = 'F';
-
-      }    
-
-   }
-
-   return grade;
-} */
-
-
 char get_grade(int m) {
 
    char grade;
@@ -128,13 +96,25 @@ char get_grade(int m) {
    return grade;
 }
 
-int main() {
-
-   get_marks();
+void print_results() {
 
    for (int i=0; i < students_count; i++ ) {
 
-      printf("%c", get_grade(arr[i]));
+      printf("Student number = %d\n", i+1);
+      printf("Marks = %d\n", arr[i]);
+      printf("Grade = %c\n", get_grade(arr[i]));
    }
+   
+}
+
+int main() {
+
+   get_marks();
+   print_results();
+
+   // for (int i=0; i < students_count; i++ ) {
+
+   //    printf("%c\t", get_grade(arr[i]));
+   // }
    return 0;
 }
