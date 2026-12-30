@@ -23,7 +23,16 @@
    This project gives you practice with 
    arrays, functions, parameters and return values, loops, conditions, switch, break, continue, pointers, and swapping. */
 
-   int main() {
 
-      return 0;
-   }
+void show_menu() {
+
+   printf("1. Enter marks.\n");
+   printf("2. View Results.\n");
+   printf("3. Show class statics.\n");
+
+}
+
+int main() {
+
+   return 0;
+}
