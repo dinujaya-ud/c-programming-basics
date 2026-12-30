@@ -39,31 +39,33 @@ void get_marks() {
    scanf("%d", &students_count);
 
    // for(int i=1; i<=students_count; i++) {
+   while (students_count < 1 || students_count > 10) {
 
-      if (students_count < 1 || students_count > 10) {
+      printf("Only accept between 1 and 10 students\n");          
+      printf("How many students are in the class? ");
+      scanf("%d", &students_count);             
 
-         printf("Only accept between 1 and 10 students\n"); 
-         // continue;        
+   } 
+      for(int i=1; i<=students_count; i++) {
+            
+         printf("Enter marks for student %d : ", i);
+         scanf("%d", &marks);
 
-      } else {
-         
-         for(int i=1; i<=students_count; i++) {
-
-            printf("Enter marks: \n");
-            scanf("%d", &marks);
-
-            if (marks < 0 || marks > 100) {
+         if (marks < 0 || marks > 100) {
+               // printf("\nBad input !");
+               i--;
                continue;
-            }
+         }
 
-            for (; a<=students_count; a++) {
+            // for (; a<=students_count; a++) {
 
+         printf("marks gained\n");
 
+            // }      
 
+            
 
-            }
-
-         }       
+               
          
       }
    // }
