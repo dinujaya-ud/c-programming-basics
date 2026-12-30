@@ -22,7 +22,8 @@
 11. Use printf and scanf with the correct format specifiers for integers, characters, and floating-point values.
    This project gives you practice with 
    arrays, functions, parameters and return values, loops, conditions, switch, break, continue, pointers, and swapping. */
-int students_count,marks,a=0;
+int students_count,marks;
+// int a=0;
 int arr[] = {0};
 
 void show_menu() {
@@ -46,24 +47,19 @@ void get_marks() {
       scanf("%d", &students_count);             
 
    } 
-      for(int i=1; i<=students_count; i++) {
+      
+   for(int i=0; i<students_count; i++) {
             
-         printf("Enter marks for student %d : ", i);
-         scanf("%d", &marks);
+      printf("Enter marks for student %d : ", i+1);
+      scanf("%d", &marks);
 
-         if (marks < 0 || marks > 100) {
-               // printf("\nBad input !");
-               i--;
-               continue;
-         }
+      if (marks < 0 || marks > 100) {               
+         i--;
+         continue;
+      }
 
-            // for (; a<=students_count; a++) {
-
-         printf("marks gained\n");
-
-            // }      
-
-            
+      arr[i] = marks;
+      printf("%d\n", arr[i]);           
 
                
          
