@@ -1,4 +1,4 @@
-
+#include <stdio.h>
 /* Create a C program that records marks for a class, shows each student’s grade, and reports class statistics.
 1. Create a function called show_menu that displays options to enter marks, view results, show class statistics, and exit.
 2. Create a function called get_marks that asks how many students are in the class, then reads each student’s mark into an integer array. 
@@ -22,3 +22,8 @@
 11. Use printf and scanf with the correct format specifiers for integers, characters, and floating-point values.
    This project gives you practice with 
    arrays, functions, parameters and return values, loops, conditions, switch, break, continue, pointers, and swapping. */
+
+   int main() {
+
+      return 0;
+   }
