@@ -37,23 +37,28 @@ void get_marks() {
    printf("How many students are in the class? ");
    scanf("%d", &students_count);
 
-   for(int i=1; i<=students_count; i++) {
+   // for(int i=1; i<=students_count; i++) {
 
-      if (students_count >=1 && students_count <= 10) {
-
-
-
-      } else {
+      if (students_count < 1 || students_count > 10) {
 
          printf("Only accept between 1 and 10 students\n");
-         continue;
+         // continue;        
+
+      } else {
+         
+         for(int i=1; i<=students_count; i++) {
+
+
+         }       
          
       }
-   }
+   // }
 
 }
 
 int main() {
+
+   get_marks();
 
    return 0;
 }
