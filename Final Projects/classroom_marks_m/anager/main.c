@@ -1,0 +1,24 @@
+
+/* Create a C program that records marks for a class, shows each student’s grade, and reports class statistics.
+1. Create a function called show_menu that displays options to enter marks, view results, show class statistics, and exit.
+2. Create a function called get_marks that asks how many students are in the class, then reads each student’s mark into an integer array. 
+   Accept between 1 and 10 students.
+3. In get_marks, use a for loop to collect marks. If a mark is below 0 or above 100, use continue to skip it and ask for that student’s mark again.
+4. Create a function called get_grade that takes one mark as a parameter and returns a grade:
+   - 75–100: A
+   - 65–74: B
+   - 55–64: C
+   - 35–54: S
+   - 0–34: F
+5. Create a function called print_results that uses a loop to print each student’s number, mark, and grade.
+6. Create a function called calculate_average that takes the marks array and student count as parameters, adds the marks, 
+   and returns the average as a float.
+7. Create a function called find_highest_and_lowest that checks the array and reports the highest and lowest marks.
+8. Create a function called swap_marks that takes pointers to two marks and swaps their values using a temporary variable. 
+   Use it to swap the highest and lowest marks in a separate practice array, then print the values before and after the swap.
+9. In main, use a do-while loop to keep showing the menu until the user chooses to exit.
+10. Use a switch statement in main to run the selected option. 
+    Use break after each menu case and handle an invalid menu choice with a default case.
+11. Use printf and scanf with the correct format specifiers for integers, characters, and floating-point values.
+   This project gives you practice with 
+   arrays, functions, parameters and return values, loops, conditions, switch, break, continue, pointers, and swapping. */
