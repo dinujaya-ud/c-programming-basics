@@ -100,15 +100,33 @@ void get_marks() {
 } */
 
 
-char get_grade() {
+char get_grade(char g) {
 
-   
+   char grade;
 
+   if (g >= 75) {
 
+      grade = 'A';
 
+   } else if (g >= 65) {
 
+      grade = 'B';
 
+   } else if (g >= 55) {
 
+      grade = 'C';
+
+   } else if (g >= 35) {
+
+      grade = 'S';
+
+   } else {
+
+      grade = 'F';
+
+   } 
+
+   return grade;
 
 }
 
@@ -118,13 +136,13 @@ int main() {
 
    get_marks();
 
-   for (int x=0; x < students_count; x++ ) {
+   for (int i=0; i < students_count; i++ ) {
 
-      printf("%c", get_grade(arr[x]));
+      printf("%c", get_grade(arr[i]));
 
    }
 
-   get_grade();
+   // get_grade();
 
    return 0;
 }
