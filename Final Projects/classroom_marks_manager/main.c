@@ -137,6 +137,7 @@ int main() {
    show_menu();
 
    int choice;
+   scanf("%d", &choice);
 
    switch (choice) {
    case 1:
@@ -146,14 +147,23 @@ int main() {
    case 2:
       print_results();
    break;
+
+   case 3:
+      find_highest_and_lowest();
+   break;
+
+   case 4:
+      
+   break;
    
    default:
+      printf("\nInvalid choice. try again\n");
       break;
    }
 
-   get_marks();
-   print_results();
-   find_highest_and_lowest();
+   // get_marks();
+   // print_results();
+   // find_highest_and_lowest();
 
    return 0;
 }
