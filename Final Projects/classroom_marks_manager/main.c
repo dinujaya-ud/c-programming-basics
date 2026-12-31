@@ -33,7 +33,7 @@ void find_highest_and_lowest();
 int students_count=0,marks;
 
 int arr[] = {0};
-
+// int z=0;
 
 int main() {   
 
@@ -55,6 +55,9 @@ int main() {
       break;
 
       case 3:
+         for (int i=0; i < students_count; i++ ) {            
+            calculate_average(arr[i]);
+         }
          find_highest_and_lowest();
       break;
 
@@ -68,8 +71,7 @@ int main() {
       }
 
    } while (choice != 4);
-  
-  
+    
    return 0;
 }
 
@@ -161,6 +163,13 @@ void print_results() {
 
 float calculate_average(int marks, int count) {
 
+   int sum=0;
+
+   for (int i=0; i<= count; i++) {
+
+
+
+   }
 
 
 }
