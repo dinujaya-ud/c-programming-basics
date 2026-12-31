@@ -114,10 +114,14 @@ void find_highest_and_lowest(){
 
    while (i<students_count) {
 
-      printf("%d\t", arr[i]);
-      i++;
+      if (arr[i] > max) {
 
+         max = arr[i];
+
+      }     
+      i++;
    }
+   printf("Max = %d", max);
 
 }
 
