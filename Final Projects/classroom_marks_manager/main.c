@@ -27,10 +27,12 @@ void show_menu();
 void get_marks();
 char get_grade(int m);
 void print_results();
+float calculate_average(int marks, int count);
+void find_highest_and_lowest();
 
 int students_count,marks;
 // int a=0;
-int arr[] = {0};
+int arr[] = {};
 
 void show_menu() {
 
@@ -101,10 +103,29 @@ void print_results() {
    
 }
 
+float calculate_average(int marks, int count) {
+
+
+
+}
+
+void find_highest_and_lowest(){
+   int i=0,max=0;
+
+   while (i<students_count) {
+
+      printf("%d\t", arr[i]);
+      i++;
+
+   }
+
+}
+
 int main() {
 
    get_marks();
    print_results();
+   find_highest_and_lowest();
 
    return 0;
 }
