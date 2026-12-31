@@ -31,8 +31,47 @@ float calculate_average(int marks, int count);
 void find_highest_and_lowest();
 
 int students_count=0,marks;
-// int a=0;
+
 int arr[] = {0};
+
+
+int main() {   
+
+   int choice;   
+
+   do {
+
+      show_menu();
+      scanf("%d", &choice);
+
+      switch (choice) {
+
+      case 1:
+         get_marks();
+      break;
+
+      case 2:
+         print_results();
+      break;
+
+      case 3:
+         find_highest_and_lowest();
+      break;
+
+      case 4:
+         
+      break;
+      
+      default:
+         printf("\nInvalid choice. try again\n");
+         break;
+      }
+
+   } while (choice != 4);
+  
+  
+   return 0;
+}
 
 void show_menu() {
 
@@ -95,7 +134,7 @@ char get_grade(int m) {
       return grade;
 
    } else {
-      printf("Please Enter marks first\n");
+      printf("\nPlease Enter marks first\n");
 
    }
 
@@ -114,7 +153,7 @@ void print_results() {
 
    } 
    else {
-      printf("Please Enter marks first\n");
+      printf("\nPlease Enter marks first\n");
 
    }
    
@@ -151,45 +190,7 @@ void find_highest_and_lowest(){
    }
 
    else {
-      printf("Please Enter marks first\n");
+      printf("\nPlease Enter marks first\n");
 
    }
-}
-
-int main() {   
-
-   int choice;   
-
-   do {
-
-      show_menu();
-      scanf("%d", &choice);
-
-      switch (choice) {
-
-      case 1:
-         get_marks();
-      break;
-
-      case 2:
-         print_results();
-      break;
-
-      case 3:
-         find_highest_and_lowest();
-      break;
-
-      case 4:
-         
-      break;
-      
-      default:
-         printf("\nInvalid choice. try again\n");
-         break;
-      }
-
-   } while (choice != 4);
-  
-  
-   return 0;
 }
