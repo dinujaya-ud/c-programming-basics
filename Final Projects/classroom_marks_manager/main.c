@@ -30,13 +30,13 @@ void print_results();
 float calculate_average(int marks, int count);
 void find_highest_and_lowest();
 
-int students_count,marks;
+int students_count=0,marks;
 // int a=0;
-int arr[] = {};
+int arr[] = {0};
 
 void show_menu() {
 
-   printf("1. Enter marks.\n");
+   printf("\n1. Enter marks.\n");
    printf("2. View Results.\n");
    printf("3. Show class statics.\n");
    printf("4. Exit.\n");
@@ -72,34 +72,50 @@ void get_marks() {
 
 char get_grade(int m) {
 
-   char grade;
+   if (students_count != 0) {
 
-   if (m >= 75) {
-      grade = 'A';
+      char grade;
 
-   } else if (m >= 65) {
-      grade = 'B';
+      if (m >= 75) {
+         grade = 'A';
 
-   } else if (m >= 55) {
-      grade = 'C';
+      } else if (m >= 65) {
+         grade = 'B';
 
-   } else if (m >= 35) {
-      grade = 'S';
+      } else if (m >= 55) {
+         grade = 'C';
+
+      } else if (m >= 35) {
+         grade = 'S';
+
+      } else {
+         grade = 'F';
+
+      } 
+      return grade;
 
    } else {
-      grade = 'F';
+      printf("Please Enter marks first\n");
 
-   } 
-   return grade;
+   }
+
 }
 
 void print_results() {
 
-   for (int i=0; i < students_count; i++ ) {
+   if (students_count != 0) {
 
-      printf("Student number = %d\n", i+1);
-      printf("Marks = %d\n", arr[i]);
-      printf("Grade = %c\n", get_grade(arr[i]));
+      for (int i=0; i < students_count; i++ ) {
+
+         printf("Student number = %d\n", i+1);
+         printf("Marks = %d\n", arr[i]);
+         printf("Grade = %c\n", get_grade(arr[i]));
+      }
+
+   } 
+   else {
+      printf("Please Enter marks first\n");
+
    }
    
 }
@@ -113,23 +129,31 @@ float calculate_average(int marks, int count) {
 void find_highest_and_lowest(){
    int i=0,max=0,min=101;
 
-   while (i<students_count) {
+   if (students_count != 0) {
 
-      if (arr[i] > max) {
+      while (i<students_count) {
 
-         max = arr[i];
+         if (arr[i] > max) {
 
-      }       
-      if (arr[i] < min) {
+            max = arr[i];
 
-         min = arr[i];
+         }       
+         if (arr[i] < min) {
 
-      }
-      i++;
+            min = arr[i];
+
+         }
+         i++;
+      }   
+
+      printf("Max = %d\nMin = %d\n", max,min);
+
    }
 
-   printf("Max = %d\nMin = %d", max,min);
-   
+   else {
+      printf("Please Enter marks first\n");
+
+   }
 }
 
 int main() {   
@@ -139,7 +163,7 @@ int main() {
    do {
 
       show_menu();
-      scanf("\n%d", &choice);
+      scanf("%d", &choice);
 
       switch (choice) {
 
