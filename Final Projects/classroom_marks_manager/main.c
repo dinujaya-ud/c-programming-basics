@@ -110,7 +110,7 @@ float calculate_average(int marks, int count) {
 }
 
 void find_highest_and_lowest(){
-   int i=0,max=0;
+   int i=0,max=0,min=101;
 
    while (i<students_count) {
 
@@ -118,10 +118,17 @@ void find_highest_and_lowest(){
 
          max = arr[i];
 
-      }     
+      } 
+      
+      if (arr[i] < min) {
+
+         min = arr[i];
+
+      }
       i++;
    }
-   printf("Max = %d", max);
+   printf("Max = %d\nMin = %d", max,min);
+   // printf("%d", min);
 
 }
 
