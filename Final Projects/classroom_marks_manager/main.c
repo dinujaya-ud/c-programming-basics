@@ -39,6 +39,7 @@ void show_menu() {
    printf("1. Enter marks.\n");
    printf("2. View Results.\n");
    printf("3. Show class statics.\n");
+   printf("4. Exit.\n");
 
 }
 
@@ -118,8 +119,7 @@ void find_highest_and_lowest(){
 
          max = arr[i];
 
-      } 
-      
+      }       
       if (arr[i] < min) {
 
          min = arr[i];
@@ -127,12 +127,29 @@ void find_highest_and_lowest(){
       }
       i++;
    }
-   printf("Max = %d\nMin = %d", max,min);
-   // printf("%d", min);
 
+   printf("Max = %d\nMin = %d", max,min);
+   
 }
 
 int main() {
+
+   show_menu();
+
+   int choice;
+
+   switch (choice) {
+   case 1:
+      get_marks();
+   break;
+
+   case 2:
+      print_results();
+   break;
+   
+   default:
+      break;
+   }
 
    get_marks();
    print_results();
