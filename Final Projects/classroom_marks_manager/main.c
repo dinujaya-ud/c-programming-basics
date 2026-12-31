@@ -56,7 +56,7 @@ int main() {
 
       case 3:
          for (int i=0; i < students_count; i++ ) {            
-            calculate_average(arr[i]);
+            calculate_average(arr[i], students_count);
          }
          find_highest_and_lowest();
       break;
@@ -165,9 +165,8 @@ float calculate_average(int marks, int count) {
 
    int sum=0;
 
-   for (int i=0; i<= count; i++) {
-
-
+   for (int x=0; x<students_count; x++) {
+      sum = sum + marks;
 
    }
 
