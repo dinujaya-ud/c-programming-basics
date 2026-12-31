@@ -132,38 +132,40 @@ void find_highest_and_lowest(){
    
 }
 
-int main() {
+int main() {   
 
-   show_menu();
+   int choice;   
 
-   int choice;
-   scanf("%d", &choice);
+   do {
 
-   switch (choice) {
-   case 1:
-      get_marks();
-   break;
+      show_menu();
+      scanf("\n%d", &choice);
 
-   case 2:
-      print_results();
-   break;
+      switch (choice) {
 
-   case 3:
-      find_highest_and_lowest();
-   break;
-
-   case 4:
-      
-   break;
-   
-   default:
-      printf("\nInvalid choice. try again\n");
+      case 1:
+         get_marks();
       break;
-   }
 
-   // get_marks();
-   // print_results();
-   // find_highest_and_lowest();
+      case 2:
+         print_results();
+      break;
 
+      case 3:
+         find_highest_and_lowest();
+      break;
+
+      case 4:
+         
+      break;
+      
+      default:
+         printf("\nInvalid choice. try again\n");
+         break;
+      }
+
+   } while (choice != 4);
+  
+  
    return 0;
 }
