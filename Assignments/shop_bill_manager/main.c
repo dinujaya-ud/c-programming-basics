@@ -7,10 +7,13 @@ Create a C program that records item prices, calculates the bill, and reports th
 
 1. Create a function called show_menu that displays options to enter prices, show prices, show the bill summary, and exit.
 2. Create a function called get_prices that asks how many items the customer is buying. Accept between 1 and 10 items.
-3. In get_prices, use a for loop to read each item’s price into a float array. If a price is less than zero, use continue to ask for that price again.
-4. Create a function called calculate_total that takes the price array and item count as parameters, adds the prices, and returns the total as a float.
+3. In get_prices, use a for loop to read each item’s price into a float array. If a price is less than zero, 
+   use continue to ask for that price again.
+4. Create a function called calculate_total that takes the price array and item count as parameters, adds the prices, 
+   and returns the total as a float.
 5. Create a function called find_highest_and_lowest that checks the array and prints the highest and lowest prices.
-6. Create a function called apply_discount that takes the total bill as a parameter. Use if-else: if the total is 5000 or more, apply a 10% discount. Otherwise, apply no discount. Return the final bill amount.
+6. Create a function called apply_discount that takes the total bill as a parameter. Use if-else: if the total is 5000 or more, 
+apply a 10% discount. Otherwise, apply no discount. Return the final bill amount.
 7. Create a function called print_receipt that prints the total bill, discount amount, and final amount to pay.
 8. Create a function called swap_prices that takes pointers to two prices and swaps them using a temporary variable. Use it to swap two prices in a separate practice array, then print the values before and after the swap.
 9. In main, use a do-while loop to keep showing the menu until the customer chooses Exit.
@@ -25,6 +28,8 @@ Use arrays, functions, loops, conditions, switch, if-else, break, continue, poin
 void show_menu();
 void get_prices();
 
+int items_count;
+
 void show_menu() {
 
     printf("1. Enter prices.\n");
@@ -36,8 +41,12 @@ void show_menu() {
 
 void get_prices() {
 
-    printf("how many items the customer is buying?\n");
+    while (items_count > 0 && items_count < 11) {
 
+        printf("how many items the customer is buying?\n");
+        scanf("%d", &items_count);
+
+    }
 }
 
 int main() {
