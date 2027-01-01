@@ -29,11 +29,12 @@ char get_grade(int m);
 void print_results();
 float calculate_average(int marks, int count);
 void find_highest_and_lowest();
+void swap_marks();
 
 int students_count=0,marks;
 
-int arr[] = {0};
-// int z=0;
+int arr[10] = {};
+int swap_arr[10] = {};
 
 int main() {   
 
@@ -201,4 +202,17 @@ void find_highest_and_lowest(){
       printf("\nPlease Enter marks first\n");
 
    }
+}
+
+void swap_marks() {
+
+   for (int i=0; i<=students_count; i++) {
+
+      printf("%d\t", arr[i]);
+
+   }
+
+
+
+
 }
