@@ -169,6 +169,7 @@ float calculate_average(int marks[10], int count) {
 
     for (int i = 0; i < count; i++) {
         sum = sum + marks[i];
+
     }
 
     return sum / count;
@@ -216,7 +217,7 @@ void swap_marks() {
 
       swap_arr[i] = arr[i];
 
-      printf("\n%d\t", swap_arr[i]);
+      printf("%d\t", swap_arr[i]);
 
    }
 
