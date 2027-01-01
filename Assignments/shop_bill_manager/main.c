@@ -29,6 +29,7 @@ void show_menu();
 void get_prices();
 
 int items_count;
+float arr[10] = {};
 
 void show_menu() {
 
@@ -46,7 +47,13 @@ void get_prices() {
         printf("\nhow many items the customer is buying?\n");
         scanf("%d", &items_count);
 
-    } while (items_count > 10 && items_count < 0);
+    } while (items_count > 10 || items_count <= 0);
+
+    for (int i=0; i<items_count; i++) {
+
+        printf("Enter item %d's prize: ", i+1);
+        scanf("%f", &arr[i]);
+    }
 }
 
 int main() {
