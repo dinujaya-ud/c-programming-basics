@@ -1,3 +1,4 @@
+#include <stdio.h>
 /* 
 
 C Assignment: Simple Shop Bill Manager
@@ -16,7 +17,33 @@ Create a C program that records item prices, calculates the bill, and reports th
 10. In main, use a switch statement to handle the menu choices. Add a break after each case and a default case for an invalid choice.
 11. Use if-else in apply_discount to decide whether to give a discount.
 12. If the customer chooses to show prices or the bill summary before entering prices, print a message asking them to enter prices first.
-13. Use printf and scanf with the correct format specifiers for integers and floating-point numbers.
-Use arrays, functions, loops, conditions, switch, if-else, break, continue, pointers, and swapping in your program. 
+13. Use printf and scanf with the correct format specifiers for integers and floating-point numbers.                                   
+Use arrays, functions, loops, conditions, switch, if-else, break, continue, pointers, and swapping in your program.             
 
 */
+
+void show_menu();
+void get_prices();
+
+void show_menu() {
+
+    printf("1. Enter prices.\n");
+    printf("2. Show prices.\n");
+    printf("3. Show the bill summery.\n");
+    printf("4. Exit.\n");
+
+}
+
+void get_prices() {
+
+    printf("how many items the customer is buying?\n");
+
+}
+
+int main() {
+
+    show_menu();
+
+    return 0;
+
+}
