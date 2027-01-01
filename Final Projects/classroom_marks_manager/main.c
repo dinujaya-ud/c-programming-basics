@@ -27,7 +27,7 @@ void show_menu();
 void get_marks();
 char get_grade(int m);
 void print_results();
-float calculate_average(int marks, int count);
+float calculate_average(int marks[10], int count);
 void find_highest_and_lowest();
 void swap_marks();
 
@@ -56,9 +56,8 @@ int main() {
       break;
 
       case 3:
-         for (int i=0; i < students_count; i++ ) {            
-            calculate_average(arr[i], students_count);
-         }
+         float average = calculate_average(arr, students_count);
+         printf("Average: %.2f\n", average);
          find_highest_and_lowest();
          swap_marks();
 
@@ -164,19 +163,15 @@ void print_results() {
    
 }
 
-float calculate_average(int marks, int count) {
+float calculate_average(int marks[10], int count) {
 
-   int sum=0,avg=0;
+   int sum = 0;
 
-   sum = sum + marks;
-   avg = sum/students_count;
+    for (int i = 0; i < count; i++) {
+        sum = sum + marks[i];
+    }
 
-   // for (int x=0; x<students_count; x++) {
-   //    sum = sum + marks;
-
-   // }
-
-   return avg;
+    return sum / count;
 
 }
 
