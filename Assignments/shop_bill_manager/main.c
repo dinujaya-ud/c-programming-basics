@@ -41,17 +41,18 @@ void show_menu() {
 
 void get_prices() {
 
-    while (items_count > 0 && items_count < 11) {
+    do {
 
-        printf("how many items the customer is buying?\n");
+        printf("\nhow many items the customer is buying?\n");
         scanf("%d", &items_count);
 
-    }
+    } while (items_count > 10 && items_count < 0);
 }
 
 int main() {
 
     show_menu();
+    get_prices();
 
     return 0;
 
