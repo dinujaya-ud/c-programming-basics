@@ -38,7 +38,13 @@ int main() {
     printf("First number = %d\n", *ptr1);
     printf("Second number = %d\n", *ptr2);
 
+    temp = *ptr1;
+    *ptr1 = *ptr2;
+    *ptr2 = temp;
 
+    printf("\nBefore\n");
+    printf("First number = %d\n", *ptr1);
+    printf("Second number = %d\n", *ptr2);
 
 
 
