@@ -33,7 +33,7 @@ void swap_marks();
 
 int students_count=0,marks;
 
-int arr[10] = {};
+int arr[10] = {1,2,3,4,5,6,7};
 int swap_arr[10] = {};
 
 int main() {   
@@ -60,6 +60,8 @@ int main() {
             calculate_average(arr[i], students_count);
          }
          find_highest_and_lowest();
+         swap_marks();
+
       break;
 
       case 4:
@@ -164,13 +166,17 @@ void print_results() {
 
 float calculate_average(int marks, int count) {
 
-   int sum=0;
+   int sum=0,avg=0;
 
-   for (int x=0; x<students_count; x++) {
-      sum = sum + marks;
+   sum = sum + marks;
+   avg = sum/students_count;
 
-   }
+   // for (int x=0; x<students_count; x++) {
+   //    sum = sum + marks;
 
+   // }
+
+   return avg;
 
 }
 
@@ -205,14 +211,18 @@ void find_highest_and_lowest(){
 }
 
 void swap_marks() {
+   
+   int high,low,temp;
+   int *ptr1 = &high;
+   int *ptr2 = &low;
+
 
    for (int i=0; i<=students_count; i++) {
 
-      printf("%d\t", arr[i]);
+      swap_arr[i] = arr[i];
+
+      printf("\n%d\t", swap_arr[i]);
 
    }
-
-
-
 
 }
