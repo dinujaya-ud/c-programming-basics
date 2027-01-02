@@ -114,12 +114,15 @@ float apply_discount(float sum) {
     if (sum >= 5000) {
 
         discount = sum * 10.0/100;
-        final_amount = sum + discount;
+        final_amount = sum - discount;
 
        return final_amount;
 
     } else {
-        printf("- No Discount -\n");
+        printf(" ( No Discount )\n");
+        final_amount = sum;
+        return final_amount;
+
     }
 
 }
@@ -128,7 +131,13 @@ void print_receipt() {
 
     printf("\nTotal bill: %.2f\n", sum);
 
-    printf("discount amount: %.2f", sum*(10.0/100));
+    if (sum >=5000) {
+        printf("discount amount: %.2f\n", sum*(10.0/100));
+    }
+    else {
+        printf("discount amount: 000.00");
+    }
+    
 
     printf("Final amount to pay is: %.2f\n", apply_discount(sum));
 
