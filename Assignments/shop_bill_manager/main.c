@@ -53,6 +53,13 @@ void get_prices() {
 
         printf("Enter item %d's prize: ", i+1);
         scanf("%f", &arr[i]);
+
+        if (arr[i] < 0) {
+            i--;
+            continue;
+
+        }
+
     }
 }
 
