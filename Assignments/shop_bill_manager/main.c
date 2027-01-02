@@ -28,6 +28,7 @@ Use arrays, functions, loops, conditions, switch, if-else, break, continue, poin
 void show_menu();
 void get_prices();
 float calculate_total(float arr[], int count);
+void find_highest_and_lowest();
 
 int items_count,a=0;
 float arr[10] = {};
@@ -81,22 +82,37 @@ float calculate_total(float arr[], int count) {
 
 }
 
-int main() {
+void find_highest_and_lowest() {
 
-    int count = items_count;
+    float max=0,min=99999;
+
+    for (int i=0; i<items_count; i++) {
+
+        if (max<=arr[i]) {
+
+            max = arr[i]; 
+
+        }
+
+        if (min>=arr[i]) {
+
+            min = arr[i]; 
+
+        }
+
+    }
+
+    printf("\nMax = %.2f\nMin = %.2f\n", max,min);
+
+}
+
+int main() {
 
     show_menu();
     get_prices();
 
-    printf("Sum = %.2f", calculate_total(arr, count));
-    
-    // float prize_array = arr[a];
-    // for (int i=0; i<items_count; i++) {
-
-    //    printf("%f", (arr[i]));
-
-    // }
-
+    printf("Sum = %.2f\n", calculate_total(arr, items_count));
+    find_highest_and_lowest();
 
     return 0;
 
