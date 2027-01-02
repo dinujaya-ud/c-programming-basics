@@ -27,8 +27,9 @@ Use arrays, functions, loops, conditions, switch, if-else, break, continue, poin
 
 void show_menu();
 void get_prices();
+float calculate_total(float arr[], int count);
 
-int items_count;
+int items_count,a=0;
 float arr[10] = {};
 
 void show_menu() {
@@ -47,6 +48,11 @@ void get_prices() {
         printf("\nhow many items the customer is buying?\n");
         scanf("%d", &items_count);
 
+        if (items_count > 10 || items_count <= 0) {
+            printf("Sorry only accept between 1 and 10\n");
+
+        }
+
     } while (items_count > 10 || items_count <= 0);
 
     for (int i=0; i<items_count; i++) {
@@ -63,10 +69,34 @@ void get_prices() {
     }
 }
 
+float calculate_total(float arr[], int count) {
+
+    float sum=0;
+    for (int i=0; i<count; i++) {
+
+        sum = sum + arr[i];
+    }    
+
+    return sum;
+
+}
+
 int main() {
+
+    int count = items_count;
 
     show_menu();
     get_prices();
+
+    printf("Sum = %.2f", calculate_total(arr, count));
+    
+    // float prize_array = arr[a];
+    // for (int i=0; i<items_count; i++) {
+
+    //    printf("%f", (arr[i]));
+
+    // }
+
 
     return 0;
 
