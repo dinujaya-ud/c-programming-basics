@@ -30,6 +30,7 @@ void get_prices();
 float calculate_total(float arr[], int count);
 void find_highest_and_lowest();
 float apply_discount(float sum);
+void print_receipt();
 
 int items_count,a=0;
 float sum=0;
@@ -74,7 +75,6 @@ void get_prices() {
 
 float calculate_total(float arr[], int count) {
 
-    // float sum=0;
     for (int i=0; i<count; i++) {
 
         sum = sum + arr[i];
@@ -101,7 +101,6 @@ void find_highest_and_lowest() {
             min = arr[i]; 
 
         }
-
     }
 
     printf("\nMax = %.2f\nMin = %.2f\n", max,min);
@@ -125,6 +124,16 @@ float apply_discount(float sum) {
 
 }
 
+void print_receipt() {
+
+    printf("\nTotal bill: %.2f\n", sum);
+
+    printf("discount amount: %.2f", sum*(10.0/100));
+
+    printf("Final amount to pay is: %.2f\n", apply_discount(sum));
+
+}
+
 int main() {
 
     show_menu();
@@ -133,7 +142,8 @@ int main() {
     printf("Sum = %.2f\n", calculate_total(arr, items_count));
     find_highest_and_lowest();
 
-    printf("%.2f", apply_discount(sum));
+    // printf("\nPrize after discount: %.2f", apply_discount(sum));
+    print_receipt();
 
     return 0;
 
